@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chataikaara | Where Tradition Meets Modern Living</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "text-charcoal": "#2B2B2B",
+                        "outline-variant": "#cdc6ba",
+                        "inverse-on-surface": "#f5f0ed",
+                        "on-surface": "#1c1b1a",
+                        "secondary-fixed-dim": "#f1bd80",
+                        "on-secondary-fixed": "#2a1700",
+                        "surface-container": "#f2edea",
+                        "tertiary": "#5f5d68",
+                        "inverse-surface": "#32302e",
+                        "on-primary-container": "#686150",
+                        "on-tertiary-container": "#62606b",
+                        "secondary-container": "#fdc88a",
+                        "secondary": "#7d5624",
+                        "primary": "#655e4d",
+                        "on-secondary-container": "#78521f",
+                        "text-soft-brown": "#8A7A63",
+                        "tertiary-container": "#e0dce9",
+                        "surface-tint": "#655e4d",
+                        "surface-variant": "#e6e2df",
+                        "tertiary-fixed": "#e5e0ee",
+                        "tertiary-fixed-dim": "#c8c5d1",
+                        "surface-container-high": "#ece7e4",
+                        "on-secondary-fixed-variant": "#623f0d",
+                        "inverse-primary": "#d0c5b1",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e6e2df",
+                        "surface-container-low": "#f8f3f0",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffddb8",
+                        "on-primary-fixed": "#201b0e",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#ece1cc",
+                        "outline": "#7c766d",
+                        "primary-fixed-dim": "#d0c5b1",
+                        "on-background": "#1c1b1a",
+                        "on-tertiary-fixed-variant": "#474650",
+                        "surface-bright": "#fdf8f5",
+                        "surface-white": "#FFFFFF",
+                        "surface-container-lowest": "#ffffff",
+                        "accent-deep-brown": "#7A5C3E",
+                        "on-tertiary-fixed": "#1b1b24",
+                        "primary-container": "#e8ddc8",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#4d4637",
+                        "error": "#ba1a1a",
+                        "surface": "#fdf8f5",
+                        "background": "#fdf8f5",
+                        "background-ivory": "#FAF7F2",
+                        "on-surface-variant": "#4b463e",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#ded9d6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit-xs": "4px",
+                        "unit-sm": "8px",
+                        "unit-lg": "24px",
+                        "section-desktop": "80px",
+                        "section-mobile": "40px",
+                        "container-max": "1280px",
+                        "unit-md": "16px",
+                        "grid-gap": "32px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Noto Serif"],
+                        "h1": ["Noto Serif"],
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h3": ["Noto Serif"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["22px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .woven-pattern {
+            background-image: radial-gradient(#7A5C3E 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.05;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(250, 247, 242, 0.4) 0%, rgba(250, 247, 242, 1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-ivory text-text-charcoal font-body-lg selection:bg-accent-deep-brown selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/90 dark:bg-stone-950/90 backdrop-blur-md border-b border-stone-200 dark:border-stone-800 shadow-sm transition-all h-20">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-8 h-full">
+<div class="text-2xl font-serif font-bold tracking-tighter text-stone-900 dark:text-stone-100 cursor-pointer">
+                Chataikaara
+            </div>
+<div class="hidden md:flex items-center space-x-10 font-serif tracking-wide uppercase text-sm font-medium">
+<a class="text-orange-800 dark:text-orange-300 border-b-2 border-orange-800 dark:border-orange-300 pb-1 cursor-pointer transition-all active:scale-95" href="#page-index-chat">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-all active:scale-95" href="#page-our-story">Our Story</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-all active:scale-95" href="#page-collections">Collections</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-all active:scale-95" href="#page-support">Support</a>
+</div>
+<div class="flex items-center space-x-6 text-orange-900 dark:text-orange-200">
+<a href="#page-search" class="material-symbols-outlined cursor-pointer hover:opacity-75 transition-all active:scale-95" data-icon="search">search</a>
+<a href="#page-cart" class="material-symbols-outlined cursor-pointer hover:opacity-75 transition-all active:scale-95" data-icon="shopping_bag">shopping_bag</a>
+<a href="#page-profile" class="material-symbols-outlined cursor-pointer hover:opacity-75 transition-all active:scale-95" data-icon="person">person</a>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+
+<!-- ==== index chat.html ==== -->
+<main id="page-index-chat" class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[90vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A high-end lifestyle photograph of handcrafted woven mats and luxury home decor arranged in a sun-drenched, minimalist living room with warm wooden floors and ivory walls. The lighting is soft and natural, highlighting the intricate texture of the natural fibers and the earthy gold tones of the products. The mood is serene, sophisticated, and evokes a premium sense of modern heritage and artisanal quality." src="4.jpeg"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="font-h1 text-h1 text-text-charcoal mb-6">Where Tradition Meets Modern Living</h1>
+<p class="font-body-lg text-body-lg text-text-soft-brown mb-10 max-w-lg">
+                        Discover the soul of Indian craftsmanship through our curated collection of contemporary woven masterpieces.
+                    </p>
+<button class="bg-accent-deep-brown text-white px-10 py-4 rounded-lg font-label-caps text-label-caps shadow-lg hover:translate-y-[-2px] transition-all active:scale-95">
+                        EXPLORE COLLECTIONS
+                    </button>
+</div>
+</div>
+</section>
+<!-- Our Story Teaser -->
+<section class="py-section-desktop relative">
+<div class="woven-pattern absolute inset-0 pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-grid-gap items-center">
+<div class="space-y-6">
+<span class="font-label-caps text-label-caps text-accent-deep-brown">THE BRAND PHILOSOPHY</span>
+<h2 class="font-h2 text-h2">A Legacy Woven for Today</h2>
+<p class="font-body-lg text-body-lg text-text-charcoal opacity-80 leading-relaxed">
+                        Chataikaara was born from a desire to preserve the ancient art of Chatai weaving while reimagining it for the modern aesthetic. We partner with master artisans across rural India, ensuring each piece tells a story of heritage, patience, and impeccable skill. 
+                    </p>
+<p class="font-body-lg text-body-lg text-text-charcoal opacity-80 leading-relaxed">
+                        Our materials are ethically sourced, reflecting our commitment to sustainable luxury that honors both the maker and the earth.
+                    </p>
+<a class="inline-block font-label-caps text-label-caps text-accent-deep-brown border-b border-accent-deep-brown pb-1 hover:opacity-70 transition-opacity" href="#">READ OUR STORY</a>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] bg-surface-container-high rounded-xl overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A close-up, high-detail photograph of a skilled artisan's hands meticulously weaving natural dried grass fibers into a geometric pattern. The lighting is warm and directional, casting soft shadows that emphasize the tactile nature of the material. The background is a blurred, neutral-toned traditional workshop setting, conveying a sense of quiet focus and timeless craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRKvVi8ZPbLqllKP_ZaAnxkG_rA2SdwSAgCTl8a3R8-Rkzd70GXY2CESlwK21CFwSpVf2RTE6teDApVLzYVVFbqNENY1atYzxa5-LyJIRuF285Pd4226AbJ9rCTzMwXxiJzm3LV_1kxer1YcMij9EeAnmFIVpKWfRYP5wF_gfIBc-msQoog62oP2jGxxIHUvlOBz7uMStjTMG2_32Ly8OVeMPgm7MQg70inmJaBLRrUmV6u7SHWBHGcGVBx145mGp71xutVXWYDPE"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-white p-8 rounded-lg shadow-lg max-w-xs hidden lg:block">
+<p class="font-serif italic text-h3 text-text-charcoal">"Craft is the bridge between our ancestors and our future."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Collections Bento Grid -->
+<section class="py-section-desktop bg-surface-container-low">
+<div class="max-w-[1280px] mx-auto px-8">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-accent-deep-brown">CURATED SELECTIONS</span>
+<h2 class="font-h2 text-h2 mt-2">Featured Collections</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[800px]">
+<!-- Large Card: Bags -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl shadow-md bg-white transition-all hover:-translate-y-1 hover:shadow-xl">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist studio product shot of a collection of premium woven handbags in various earthy tones like ochre, deep brown, and cream. The bags are arranged artistically on stepped platforms of light wood against an ivory background. The lighting is bright and clean, emphasizing the luxurious texture of the weave and the high-quality leather accents." src="5.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 text-white w-full">
+<h3 class="font-h3 text-h3 mb-2">Artisanal Carryalls</h3>
+<p class="font-body-sm mb-6 opacity-90 max-w-sm text-surface-container">Elegance meets functionality in our signature woven bag series.</p>
+<a href="#page-collections" class="inline-block bg-white text-text-charcoal px-6 py-2 rounded-lg font-label-caps text-label-caps hover:bg-accent-deep-brown hover:text-white transition-colors">SHOP BAGS</a>
+</div>
+</div>
+<!-- Small Card 1: Mats -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl shadow-md bg-white transition-all hover:-translate-y-1 hover:shadow-xl">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A lifestyle shot of a large, circular woven floor mat in a modern sunroom with large windows. A single olive tree in a ceramic pot sits partially on the mat, creating a serene, organic indoor-outdoor feeling." src="tray.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white w-full">
+<h3 class="font-h3 text-h3 mb-2">Heritage Mats</h3>
+<a href="#page-collections" class="inline-block font-label-caps text-label-caps border-b border-white pb-1">EXPLORE</a>
+</div>
+</div>
+<!-- Small Card 2: Decor -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl shadow-md bg-white transition-all hover:-translate-y-1 hover:shadow-xl">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A curated arrangement of woven home decor items, including wall hangings and small baskets displayed in a bright, modern interior setting." src="5.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white w-full">
+<h3 class="font-h3 text-h3 mb-2">Modern Accents</h3>
+<a href="#page-collections" class="inline-block font-label-caps text-label-caps border-b border-white pb-1">EXPLORE</a>
+</div>
+</div>
+<!-- Medium Card: Lifestyle -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl shadow-md bg-white transition-all hover:-translate-y-1 hover:shadow-xl">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-key lifestyle image featuring a serene morning scene in a contemporary home. A woven breakfast tray sits on a bed with crisp white linens." src="tray.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute top-0 right-0 p-10 text-right">
+<span class="bg-accent-deep-brown text-white px-4 py-1 rounded-full font-label-caps text-[10px]">NEW ARRIVALS</span>
+</div>
+<div class="absolute bottom-0 left-0 p-10 text-white w-full">
+<h3 class="font-h3 text-h3 mb-2">The Sanctuary Collection</h3>
+<a href="#page-collections" class="inline-block bg-white text-text-charcoal px-6 py-2 rounded-lg font-label-caps text-label-caps hover:bg-accent-deep-brown hover:text-white transition-colors">SHOP ALL</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Art of Weaving (Craftsmanship Highlight) -->
+<section class="py-section-desktop overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-8">
+<div class="flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-12 -left-12 w-48 h-48 bg-primary-container rounded-full opacity-30 blur-3xl"></div>
+<img class="rounded-2xl shadow-2xl relative z-10 w-full h-auto object-cover aspect-[4/3]" data-alt="A beautiful, artistic wide shot of raw, unprocessed golden fibers of sisal and jute hanging to dry in a sunlit field." src="7.jpeg"/>
+</div>
+<div class="w-full md:w-1/2 space-y-8">
+<span class="font-label-caps text-label-caps text-accent-deep-brown">OUR CRAFT</span>
+<h2 class="font-h2 text-h2 leading-tight">Honoring the Rhythm of the Loom</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="eco">eco</span>
+</div>
+<div>
+<h4 class="font-serif font-bold text-lg">Sustainable Sourcing</h4>
+<p class="font-body-sm text-text-soft-brown">We use locally-sourced, rapidly renewable natural fibers that leave minimal footprint.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="gesture">gesture</span>
+</div>
+<div>
+<h4 class="font-serif font-bold text-lg">Master Weaving</h4>
+<p class="font-body-sm text-text-soft-brown">Every knot is hand-tied by artisans whose families have practiced this art for generations.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="verified">verified</span>
+</div>
+<div>
+<h4 class="font-serif font-bold text-lg">Quality Guaranteed</h4>
+<p class="font-body-sm text-text-soft-brown">Our rigorous quality checks ensure that every piece is a durable work of art.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Social CTA -->
+<section class="py-section-desktop bg-accent-deep-brown text-white">
+<div class="max-w-2xl mx-auto px-8 text-center space-y-8">
+<h2 class="font-h2 text-h2">Join the Collective</h2>
+<p class="font-body-lg opacity-80">Subscribe for early access to limited collections and stories from our weaving communities.</p>
+<form class="flex flex-col sm:flex-row gap-4 mt-8">
+<input class="flex-1 bg-white/10 border border-white/20 rounded-lg px-6 py-4 text-white placeholder:text-white/50 focus:ring-2 focus:ring-white/30 focus:border-transparent outline-none" placeholder="Your email address" type="email"/>
+<button class="bg-white text-accent-deep-brown px-10 py-4 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-colors">SUBSCRIBE</button>
+</form>
+</div>
+</section>
+</main>
+
+<!-- ==== collections.html ==== -->
+
+<main id="page-collections" style="display:none;" class="pt-32 pb-24 px-8 max-w-[1280px] mx-auto min-h-screen bg-background-ivory">
+    <!-- Header Section -->
+    <div class="mb-12 text-center md:text-left flex flex-col md:flex-row md:items-end justify-between border-b border-stone-200 pb-8">
+        <div>
+            <h1 class="font-h1 text-h1 text-text-charcoal mb-4">The Collections</h1>
+            <p class="text-body-lg text-text-soft-brown max-w-2xl leading-relaxed">
+                Discover our curated selections of hand-woven masterpieces, where traditional Indian chatai techniques meet contemporary design for your modern home.
+            </p>
+        </div>
+        <div class="mt-6 md:mt-0 flex gap-4">
+            <select class="px-4 py-2 border border-stone-300 rounded-lg bg-white text-stone-700 font-label-caps text-xs tracking-widest outline-none focus:border-accent-deep-brown">
+                <option>ALL CATEGORIES</option>
+                <option>BAGS</option>
+                <option>FLOOR MATS</option>
+                <option>HOME DECOR</option>
+            </select>
+            <select class="px-4 py-2 border border-stone-300 rounded-lg bg-white text-stone-700 font-label-caps text-xs tracking-widest outline-none focus:border-accent-deep-brown">
+                <option>SORT BY: FEATURED</option>
+                <option>PRICE: LOW TO HIGH</option>
+                <option>PRICE: HIGH TO LOW</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        
+        <!-- Product 1 -->
+        <a href="#page-product-detail" class="group block cursor-pointer bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div class="relative overflow-hidden rounded-xl bg-stone-100 aspect-square">
+                <img alt="The Veda Floor Mat" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="4.jpeg"/>
+                <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0">
+                    <span class="bg-white/95 backdrop-blur text-stone-900 px-6 py-2 rounded-full font-label-caps text-xs shadow-lg">VIEW DETAILS</span>
+                </div>
+            </div>
+            <div class="mt-6 text-center pb-2">
+                <p class="font-label-caps text-[10px] text-text-soft-brown tracking-widest mb-1">FLOOR MATS</p>
+                <h4 class="font-h3 text-xl text-text-charcoal mb-1 group-hover:text-accent-deep-brown transition-colors">The Veda Floor Mat</h4>
+                <p class="font-body-sm text-stone-600">₹12,400</p>
+            </div>
+        </a>
+
+        <!-- Product 2 -->
+        <a href="#page-product-detail" class="group block cursor-pointer bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div class="relative overflow-hidden rounded-xl bg-stone-100 aspect-square">
+                <img alt="The Earthy Tote" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="5.jpeg"/>
+                <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="mt-6 text-center pb-2">
+                <p class="font-label-caps text-[10px] text-text-soft-brown tracking-widest mb-1">BAGS</p>
+                <h4 class="font-h3 text-xl text-text-charcoal mb-1 group-hover:text-accent-deep-brown transition-colors">The Earthy Tote</h4>
+                <p class="font-body-sm text-stone-600">₹8,500</p>
+            </div>
+        </a>
+
+        <!-- Product 3 -->
+        <a href="#page-product-detail" class="group block cursor-pointer bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div class="relative overflow-hidden rounded-xl bg-stone-100 aspect-square">
+                <img alt="Artisan Pink Striped Bag" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="6.jpeg"/>
+                <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="mt-6 text-center pb-2">
+                <p class="font-label-caps text-[10px] text-text-soft-brown tracking-widest mb-1">BAGS</p>
+                <h4 class="font-h3 text-xl text-text-charcoal mb-1 group-hover:text-accent-deep-brown transition-colors">Artisan Pink Striped Bag</h4>
+                <p class="font-body-sm text-stone-600">₹9,200</p>
+            </div>
+        </a>
+
+        <!-- Product 4 -->
+        <a href="#page-product-detail" class="group block cursor-pointer bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div class="relative overflow-hidden rounded-xl bg-stone-100 aspect-square">
+                <img alt="Hand-woven dark artisan tray" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="tray.jpeg"/>
+                <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="mt-6 text-center pb-2">
+                <p class="font-label-caps text-[10px] text-text-soft-brown tracking-widest mb-1">HOME DECOR</p>
+                <h4 class="font-h3 text-xl text-text-charcoal mb-1 group-hover:text-accent-deep-brown transition-colors">Hand-woven Artisan Tray</h4>
+                <p class="font-body-sm text-stone-600">₹4,800</p>
+            </div>
+        </a>
+
+        <!-- Product 5 -->
+        <a href="#page-product-detail" class="group block cursor-pointer bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div class="relative overflow-hidden rounded-xl bg-stone-100 aspect-square">
+                <img alt="Earthy Wall Panel" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="decor-panel.jpeg"/>
+                <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="mt-6 text-center pb-2">
+                <p class="font-label-caps text-[10px] text-text-soft-brown tracking-widest mb-1">HOME DECOR</p>
+                <h4 class="font-h3 text-xl text-text-charcoal mb-1 group-hover:text-accent-deep-brown transition-colors">Earthy Wall Panel</h4>
+                <p class="font-body-sm text-stone-600">₹17,500</p>
+            </div>
+        </a>
+
+        <!-- Product 6 -->
+        <a href="#page-product-detail" class="group block cursor-pointer bg-white rounded-2xl p-4 shadow-sm border border-stone-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div class="relative overflow-hidden rounded-xl bg-stone-100 aspect-square">
+                <img alt="Organza Table Cover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="red-cover.jpeg"/>
+                <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="mt-6 text-center pb-2">
+                <p class="font-label-caps text-[10px] text-text-soft-brown tracking-widest mb-1">HOME DECOR</p>
+                <h4 class="font-h3 text-xl text-text-charcoal mb-1 group-hover:text-accent-deep-brown transition-colors">Organza Table Cover</h4>
+                <p class="font-body-sm text-stone-600">₹7,200</p>
+            </div>
+        </a>
+
+    </div>
+</main>
+
+<!-- ==== our-story.html ==== -->
+
+<!-- ==== loading screen ==== -->
+<main id="page-loading" style="display:none;" class="pt-32 pb-20 px-8 flex flex-col items-center justify-center min-h-[80vh] bg-background-ivory">
+    <div class="flex flex-col items-center justify-center space-y-6">
+        <!-- Animated Spinner -->
+        <div class="relative w-20 h-20">
+            <div class="absolute inset-0 border-4 border-stone-200 rounded-full"></div>
+            <div class="absolute inset-0 border-4 border-accent-deep-brown rounded-full border-t-transparent animate-spin"></div>
+        </div>
+        <div class="text-center">
+            <h2 class="font-h3 text-h3 text-stone-800 tracking-wide mb-1">Unfolding Our Story</h2>
+            <p class="font-label-caps text-xs text-text-soft-brown tracking-widest animate-pulse">GATHERING THE THREADS...</p>
+        </div>
+    </div>
+</main>
+
+
+<!-- ==== story error ==== -->
+<main id="page-story-error" style="display:none;" class="pt-32 pb-20 px-8 flex flex-col items-center justify-center min-h-[80vh] bg-background-ivory">
+    <div class="bg-white p-12 rounded-2xl shadow-sm border border-stone-200 max-w-lg w-full text-center relative overflow-hidden">
+        <div class="w-20 h-20 bg-stone-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <span class="material-symbols-outlined text-4xl text-stone-500">wifi_off</span>
+        </div>
+        <h2 class="font-h2 text-h2 text-stone-900 mb-2">Connection Lost</h2>
+        <p class="font-body-lg text-stone-600 mb-8">We couldn't unfold our story right now due to a network interruption. Please check your connection and try again.</p>
+        
+        <div class="space-y-4">
+            <a href="#page-our-story-retry" class="block w-full bg-accent-deep-brown text-white py-4 rounded-xl font-label-caps hover:bg-stone-800 transition-colors shadow-md active:scale-95 flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-sm">refresh</span> RETRY
+            </a>
+            <a href="#page-index-chat" class="block w-full bg-white text-stone-600 border border-stone-200 py-4 rounded-xl font-label-caps hover:bg-stone-50 transition-colors">GO BACK HOME</a>
+        </div>
+    </div>
+</main>
+
+<main id="page-our-story" style="display:none;" class="pt-20">
+<!-- Hero Section -->
+<header class="relative h-[80vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-stone-900/20 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A cinematic, wide shot of a master artisan's hands carefully interlacing natural fibers on a traditional floor loom." src="4.jpeg"/>
+<div class="absolute inset-0 z-20 flex flex-col justify-center items-center text-center px-4">
+<h1 class="font-h1 text-h1 text-white mb-6 drop-shadow-md">Woven in Time</h1>
+<p class="font-body-lg text-white/90 max-w-xl text-lg leading-relaxed italic">The legacy of Bengal's weaving heartlands, reimagined for the modern home.</p>
+</div>
+</header>
+<!-- Heritage Section -->
+<section class="max-w-[1280px] mx-auto py-24 px-8 grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5">
+<span class="font-label-caps text-label-caps text-accent-deep-brown mb-4 block">Our Heritage</span>
+<h2 class="font-h2 text-h2 text-text-charcoal mb-8">From the Shores of the Hooghly</h2>
+<div class="space-y-6 text-text-soft-brown">
+<p>Chataikaara began with a simple observation: the profound elegance of the traditional Indian chatai. In the humid riverlands of rural Bengal, we discovered a craft that had remained unchanged for generations, passed down through whispers and muscle memory.</p>
+<p>Our journey is one of preservation and evolution. We don't just sell mats; we curate the soul of a landscape. Every fiber of our Madur grass is harvested with respect for the seasonal rhythms of the delta, ensuring that the Earth gives as much as it takes.</p>
+</div>
+</div>
+<div class="md:col-span-7 relative">
+<div class="absolute -inset-4 border border-outline-variant/30 rounded-xl -z-10 translate-x-4 translate-y-4"></div>
+<img class="w-full h-[500px] object-cover rounded-xl shadow-xl" data-alt="A high-resolution detail shot of a hand-woven Madur chatai mat, showcasing the intricate diamond-pattern weave of dried natural reeds." src="decor-panel.jpeg"/>
+</div>
+</section>
+<!-- Master Weavers Section -->
+<section class="bg-surface-container py-24 relative overflow-hidden">
+<div class="woven-pattern absolute inset-0"></div>
+<div class="max-w-[1280px] mx-auto px-8 relative z-10">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-accent-deep-brown mb-4 block">The Hands Behind the Craft</span>
+<h2 class="font-h2 text-h2 text-text-charcoal">The Master Weavers</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Weaver Card 1 -->
+<div class="bg-surface-white p-8 rounded-xl shadow-sm border border-outline-variant/20 hover:-translate-y-2 transition-all duration-300">
+<div class="w-full h-64 mb-6 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An intimate portrait of an elderly master weaver in a sunlit outdoor courtyard in West Bengal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqKuhiQJnr8aknJm6JYUlONYyLAkTjklSCnYYssHSCfd-eXjAYercKvlEUVrOmZr2ToHEowd6eQ8MDdPKvQaSSUCWBHzgCWTn6CM8g0gDPnYyUYfOilecy47DCvztNGvTzKJ-xnRHLuPJCka8EPGWLYhyP9PmoR39oZRFmHbhro01tACY1DOlkTVzu5oi3VHErZWvVI-ZdjmmOszN67pYmm4ixBVjIFmO5gZMJjS4gkBXFOhIYr8SDxqfVWVhDuuvcZl29xJFcCHM"/>
+</div>
+<h3 class="font-h3 text-h3 text-text-charcoal mb-2">Samiran Das</h3>
+<p class="font-body-sm text-text-soft-brown">Master of the 'Fine Silk' Weave with 42 years of experience in the Hooghly district.</p>
+</div>
+<!-- Weaver Card 2 -->
+<div class="bg-surface-white p-8 rounded-xl shadow-sm border border-outline-variant/20 hover:-translate-y-2 transition-all duration-300">
+<div class="w-full h-64 mb-6 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up of skilled hands weaving dyed organic fibers into a complex geometric pattern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_-sda0hG7zPqbT6XH9N_cU0DQP6-u1PMHcGlBQJJ0B_zOYAETDC8is96INB3QnpMBkiQEz8AzfhLMIsDMN6JjG5pRTIvzzafvyYq3q1vBedktbZu2pAXfN8oUhI9vfmuytUX6lYIvaZ7jHkNBiS_sJ43ShaRL7-uj-8DIVggNW-3nVY0teVMonookHygaauFURZ5eXfJ8BapR5uN5V-m6rEXJsa6qRIM9zLkXXRORSKwuCYirYY6wTJENmLjEMYcheD85b_bqIcM"/>
+</div>
+<h3 class="font-h3 text-h3 text-text-charcoal mb-2">Anjali Roy</h3>
+<p class="font-body-sm text-text-soft-brown">Specializes in natural pigment dyeing techniques passed down through five generations of women.</p>
+</div>
+<!-- Weaver Card 3 -->
+<div class="bg-surface-white p-8 rounded-xl shadow-sm border border-outline-variant/20 hover:-translate-y-2 transition-all duration-300">
+<div class="w-full h-64 mb-6 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A wide perspective of a traditional village weaving shed where multiple artisans are working in harmony." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc0D2_2bxj66-Kv-UtarAuq-pu8A0Fjxqtem4TlhfJV4PflsserWwvVfHFzdriOlYKYpMRgdqZazuWTM4tGfu8eK2cnlqnoMOCGK-2jXcRxVX-c2G-q6benaOLORiITb-SRDGrLtDPHWCiWzivai6K3AkiRXlFH0zl1N5ZxnqpOe7Rge6whRxx5y8G0klUg80Xx8ksIxgSz1ewao7AYZc9tCIq6Aj5OwhX747tHcCerTGuIUGDW-XuZj3IhWCpslebUnGD2RbPeDA"/>
+</div>
+<h3 class="font-h3 text-h3 text-text-charcoal mb-2">Prakash Mondal</h3>
+<p class="font-body-sm text-text-soft-brown">A visionary artisan bridging traditional techniques with contemporary architectural forms.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sustainability Section -->
+<section class="max-w-[1280px] mx-auto py-32 px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1">
+<img class="w-full aspect-[4/5] object-cover rounded-xl shadow-2xl" data-alt="A lush, vibrant image of a Madur grass field at dawn, with dewdrops clinging to the long, slender blades." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBclqUam2TMRdAxJaagt3p5TN6vNP7JPX-1nYw4HFtgRqiOmJNuVd5_0CYuob0Ui-1zN_HMa2RGfWytEpWlQZD89j3btxQahXhmqDBFJGcs3GM3uGRI2HXiQ4_QAjxD23YfS0a47Ocro11qemjvZn9MzRMv9_-ZzyMYxkR9qqe0ZzOUjjQIAiWgLskpvJlGDTIVnowGhQkvxyEZdcqQrqaCNkSW3QUuV7yOZ9ivmxGnr7uWr9k3j_5F0N8gGKTDK7j9GiO6mivm7Ek"/>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<span class="font-label-caps text-label-caps text-accent-deep-brown">A Commitment to Earth</span>
+<h2 class="font-h2 text-h2 text-text-charcoal leading-tight">Sustainability is Not a Choice, It’s Our Foundation</h2>
+<p class="font-body-lg text-text-soft-brown">We believe that luxury should never come at the cost of the planet. Chataikaara operates on a 'Circular Craft' model. We harvest only what the wetlands can replenish, use zero-waste production methods, and ensure every artisan receives a living wage that honors their mastery.</p>
+<div class="grid grid-cols-2 gap-8 pt-8">
+<div>
+<div class="flex items-center gap-3 mb-3 text-accent-deep-brown">
+<span class="material-symbols-outlined">eco</span>
+<span class="font-bold">100% Biodegradable</span>
+</div>
+<p class="text-body-sm text-text-soft-brown">Every piece we create returns to the earth without a trace of synthetic waste.</p>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-3 text-accent-deep-brown">
+<span class="material-symbols-outlined">volunteer_activism</span>
+<span class="font-bold">Fair Trade Certified</span>
+</div>
+<p class="text-body-sm text-text-soft-brown">Direct-to-artisan partnerships eliminate middlemen, putting profit back into rural villages.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="bg-stone-900 py-24 text-center">
+<div class="max-w-2xl mx-auto px-8">
+<h2 class="font-h2 text-h2 text-white mb-6">Experience the Heritage</h2>
+<p class="text-stone-400 mb-10 text-lg">Explore our curated collections of artisanal chatais, each telling a unique story of the land and its people.</p>
+<button class="bg-accent-deep-brown text-white px-10 py-4 rounded-lg font-label-caps tracking-widest hover:bg-opacity-90 transition-all shadow-lg active:scale-95">
+                    Explore Collections
+                </button>
+</div>
+</section>
+</main>
+
+<!-- ==== cart.html ==== -->
+
+<!-- ==== product detail ==== -->
+<main id="page-product-detail" style="display:none;" class="pt-32 pb-20 px-8 max-w-[1280px] mx-auto min-h-screen">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+        <!-- Image Gallery -->
+        <div class="space-y-4">
+            <div class="w-full aspect-square rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+                <img src="4.jpeg" alt="The Veda Floor Mat" class="w-full h-full object-cover" />
+            </div>
+            <div class="grid grid-cols-4 gap-4">
+                <div class="aspect-square rounded-lg overflow-hidden border-2 border-accent-deep-brown cursor-pointer">
+                    <img src="4.jpeg" alt="The Veda Floor Mat detail" class="w-full h-full object-cover" />
+                </div>
+            </div>
+        </div>
+        
+        <!-- Product Info -->
+        <div class="flex flex-col justify-center">
+            <p class="font-label-caps text-label-caps text-text-soft-brown tracking-widest mb-2">Sustainable Jute • Artisan Made</p>
+            <h1 class="font-h1 text-h1 text-text-charcoal mb-4">The Veda Floor Mat</h1>
+            <p class="font-h3 text-h3 text-text-charcoal mb-6">₹12,400</p>
+            
+            <p class="font-body-lg text-text-soft-brown mb-8 leading-relaxed">
+                Hand-woven using locally sourced, sustainable jute and natural sitalpati grass, the Veda Floor Mat brings warm, earthy textures to your living space. Each mat takes over 40 hours to weave by our master artisans in West Bengal.
+            </p>
+            
+            <div class="space-y-4 mb-10">
+                <div class="flex border-b border-stone-200 pb-2">
+                    <span class="w-1/3 font-bold text-stone-700">Material</span>
+                    <span class="w-2/3 text-stone-600">100% Natural Jute & Madur Grass</span>
+                </div>
+                <div class="flex border-b border-stone-200 pb-2">
+                    <span class="w-1/3 font-bold text-stone-700">Dimensions</span>
+                    <span class="w-2/3 text-stone-600">6ft x 4ft (180cm x 120cm)</span>
+                </div>
+                <div class="flex border-b border-stone-200 pb-2">
+                    <span class="w-1/3 font-bold text-stone-700">Care</span>
+                    <span class="w-2/3 text-stone-600">Spot clean only. Avoid prolonged moisture.</span>
+                </div>
+            </div>
+            
+            <div class="flex gap-4">
+                <a href="#page-cart" class="flex-1 bg-accent-deep-brown text-white text-center py-4 rounded-xl font-label-caps tracking-widest hover:bg-stone-800 transition-colors shadow-md active:scale-95">BUY NOW</a>
+                <button class="w-14 flex items-center justify-center border border-stone-300 rounded-xl hover:border-accent-deep-brown text-stone-400 hover:text-accent-deep-brown transition-colors">
+                    <span class="material-symbols-outlined">favorite</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<main id="page-cart" style="display:none;" class="max-w-[1280px] mx-auto px-8 pt-32 pb-20 relative">
+<header class="mb-12">
+<h1 class="font-h1 text-h1 text-text-charcoal mb-4">Your Shopping Bag</h1>
+<p class="font-body-lg text-text-soft-brown">Review your handcrafted selections before checking out.</p>
+</header>
+
+<!-- Populated Cart State -->
+<div id="cart-populated" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Bag Items -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Item 1 -->
+<div class="bg-surface-white rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] overflow-hidden flex flex-col md:flex-row transition-all hover:translate-y-[-2px] hover:shadow-[0_8px_16px_rgba(0,0,0,0.08)]">
+<div class="w-full md:w-56 h-56 shrink-0 relative overflow-hidden bg-surface-container">
+<img alt="Luxury handcrafted chatai floor mat" class="w-full h-full object-cover" src="4.jpeg"/>
+</div>
+<div class="p-8 flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-text-charcoal">The Veda Floor Mat</h3>
+<span class="font-h3 text-h3 text-text-charcoal">₹12,500</span>
+</div>
+<p class="font-label-caps text-label-caps text-text-soft-brown uppercase mb-4">Color: Natural Ochre | Size: 4' x 6'</p>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center border border-outline-variant rounded-lg overflow-hidden">
+<button class="px-4 py-2 hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-sm leading-none">remove</span></button>
+<span class="px-4 font-medium">1</span>
+<button class="px-4 py-2 hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-sm leading-none">add</span></button>
+</div>
+<button class="text-error font-label-caps text-label-caps uppercase flex items-center gap-1 hover:opacity-75 transition-all">
+<span class="material-symbols-outlined text-lg">delete</span> Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-white rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] overflow-hidden flex flex-col md:flex-row transition-all hover:translate-y-[-2px] hover:shadow-[0_8px_16px_rgba(0,0,0,0.08)]">
+<div class="w-full md:w-56 h-56 shrink-0 relative overflow-hidden bg-surface-container">
+<img alt="Hand-woven dark artisan tray" class="w-full h-full object-cover" src="tray.jpeg"/>
+</div>
+<div class="p-8 flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-h3 text-text-charcoal">Hand-Woven Tray Set</h3>
+<span class="font-h3 text-h3 text-text-charcoal">₹4,800</span>
+</div>
+<p class="font-label-caps text-label-caps text-text-soft-brown uppercase mb-4">Color: Deep Charcoal | Quantity: Set of 2</p>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center border border-outline-variant rounded-lg overflow-hidden">
+<button class="px-4 py-2 hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-sm leading-none">remove</span></button>
+<span class="px-4 font-medium">1</span>
+<button class="px-4 py-2 hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-sm leading-none">add</span></button>
+</div>
+<button class="text-error font-label-caps text-label-caps uppercase flex items-center gap-1 hover:opacity-75 transition-all">
+<span class="material-symbols-outlined text-lg">delete</span> Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Gift Section -->
+<div class="bg-surface-white rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] p-8 border border-outline-variant/30">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-accent-deep-brown" style="font-variation-settings: 'FILL' 1;">featured_seasonal_and_gifts</span>
+<h4 class="font-h3 text-h3 text-text-charcoal">Make it a Gift</h4>
+</div>
+<p class="font-body-sm text-text-soft-brown mb-6">Complimentary premium gift wrapping and a handwritten note on heritage paper.</p>
+<div class="space-y-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant text-accent-deep-brown focus:ring-accent-deep-brown" type="checkbox"/>
+<span class="font-body-lg text-text-charcoal">Add gift wrapping (+₹0)</span>
+</label>
+<textarea class="w-full bg-background-ivory border border-outline-variant rounded-lg p-4 font-body-sm focus:ring-1 focus:ring-accent-deep-brown focus:border-accent-deep-brown outline-none min-h-[100px]" placeholder="Type your handwritten note here (Max 150 characters)..."></textarea>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary -->
+<aside class="lg:col-span-4 sticky top-28">
+<div class="bg-surface-white rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] p-8">
+<h2 class="font-h3 text-h3 text-text-charcoal mb-8 border-b border-stone-100 pb-4">Order Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-body-lg text-text-soft-brown">
+<span>Subtotal</span>
+<span>₹17,300</span>
+</div>
+<div class="flex justify-between text-body-lg text-text-soft-brown">
+<span>Shipping</span>
+<span class="text-accent-deep-brown font-medium">Free</span>
+</div>
+<div class="flex justify-between text-body-lg text-text-soft-brown">
+<span>Tax (GST 12%)</span>
+<span>₹2,076</span>
+</div>
+<div class="pt-4 border-t border-stone-100 flex justify-between items-end">
+<span class="font-h3 text-h3 text-text-charcoal">Total</span>
+<div class="text-right">
+<span class="font-h2 text-h2 text-accent-deep-brown">₹19,376</span>
+</div>
+</div>
+</div>
+<a href="#page-checkout" class="block w-full bg-accent-deep-brown text-white py-4 text-center rounded-lg font-label-caps text-label-caps uppercase tracking-widest shadow-md hover:bg-stone-800 transition-all active:scale-[0.98] mb-6">Proceed to Checkout</a>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-text-soft-brown">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+<span class="font-body-sm">Arrives in 5-7 business days</span>
+</div>
+<div class="flex items-center gap-3 text-text-soft-brown">
+<span class="material-symbols-outlined text-lg">verified</span>
+<span class="font-body-sm">Authentic Handcrafted Certificate included</span>
+</div>
+<div class="flex items-center gap-3 text-text-soft-brown">
+<span class="material-symbols-outlined text-lg">lock</span>
+<span class="font-body-sm">Secure encrypted payment</span>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-stone-100">
+<div class="flex items-center justify-center gap-4 opacity-40">
+<span class="material-symbols-outlined text-2xl">credit_card</span>
+<span class="material-symbols-outlined text-2xl">account_balance_wallet</span>
+<span class="material-symbols-outlined text-2xl">contactless</span>
+</div>
+</div>
+</div>
+<div class="mt-8 px-4 text-center">
+<p class="font-body-sm text-text-soft-brown italic">“Each piece is woven with intent, preserving a legacy of craftsmanship for generations to come.”</p>
+</div>
+</aside>
+</div>
+
+<!-- Empty Cart State (Hidden by default) -->
+<div id="cart-empty" class="hidden flex-col items-center justify-center py-20 text-center">
+<div class="w-32 h-32 bg-surface-container rounded-full flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-text-soft-brown text-6xl">shopping_bag</span>
+</div>
+<h2 class="font-h2 text-h2 text-text-charcoal mb-4">Your bag is empty</h2>
+<p class="font-body-lg text-text-soft-brown mb-10 max-w-md">Looks like you haven't added any handcrafted pieces to your bag yet.</p>
+<a href="collections.html" class="bg-accent-deep-brown text-white py-4 px-10 rounded-lg font-label-caps text-label-caps uppercase tracking-widest shadow-md hover:bg-stone-800 transition-all active:scale-[0.98]">
+Explore Collections
+</a>
+</div>
+</main>
+
+<!-- ==== checkout ==== -->
+<main id="page-checkout" style="display:none;" class="pt-32 pb-20 px-8 max-w-[1280px] mx-auto min-h-screen">
+    <h1 class="font-h1 text-h1 text-text-charcoal mb-8 text-center">Checkout</h1>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+        <div class="md:col-span-7 space-y-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <h3 class="font-h3 text-h3 mb-6">Contact & Shipping</h3>
+                <div class="space-y-4">
+                    <input type="text" placeholder="Full Name" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                    <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                    <textarea placeholder="Shipping Address" rows="3" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none"></textarea>
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="City" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                        <input type="text" placeholder="Postal Code" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <h3 class="font-h3 text-h3 mb-6">Payment Method</h3>
+                <div class="space-y-4">
+                    <input type="text" placeholder="Card Number" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="MM/YY" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                        <input type="text" placeholder="CVC" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:border-accent-deep-brown focus:ring-accent-deep-brown outline-none" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="md:col-span-5">
+            <div class="bg-stone-50 p-8 rounded-2xl border border-stone-100 sticky top-32">
+                <h3 class="font-h3 text-h3 mb-6">Order Summary</h3>
+                <div class="flex justify-between items-center mb-4">
+                    <span class="text-stone-600">The Veda Floor Mat</span>
+                    <span class="font-bold">₹12,400</span>
+                </div>
+                <div class="flex justify-between items-center mb-4">
+                    <span class="text-stone-600">Hand-woven dark artisan tray</span>
+                    <span class="font-bold">₹4,800</span>
+                </div>
+                <div class="border-t border-stone-200 my-4 pt-4 flex justify-between items-center">
+                    <span class="font-bold text-lg">Total</span>
+                    <span class="font-bold text-lg text-accent-deep-brown">₹17,200</span>
+                </div>
+                <a href="#page-payment-error" class="block w-full text-center bg-accent-deep-brown text-white py-4 mt-8 rounded-xl font-label-caps hover:bg-stone-800 transition-colors shadow-md active:scale-95">PAY ₹17,200</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+
+<!-- ==== payment-error.html ==== -->
+
+<main id="page-payment-error" style="display:none;" class="pt-32 pb-20 px-8 flex flex-col items-center justify-center min-h-[70vh]">
+    <div class="bg-white p-10 rounded-2xl shadow-sm border border-red-100 max-w-md w-full text-center relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-2 bg-red-500"></div>
+        <div class="w-20 h-20 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6">
+            <span class="material-symbols-outlined text-4xl text-red-500">error</span>
+        </div>
+        <h2 class="font-h2 text-h2 text-stone-900 mb-2">Payment Failed</h2>
+        <p class="font-body-lg text-stone-600 mb-8">We couldn't process your payment for ₹17,200 at this time.</p>
+        
+        <div class="bg-stone-50 rounded-xl p-6 text-left mb-8 border border-stone-100">
+            <h4 class="font-label-caps text-xs tracking-widest text-stone-800 mb-4">TROUBLESHOOTING TIPS:</h4>
+            <ul class="space-y-3 font-body-sm text-stone-600">
+                <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-stone-400 text-sm mt-0.5">wifi</span>
+                    Please check your internet connection
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-stone-400 text-sm mt-0.5">account_balance</span>
+                    Verify your bank balance or credit limit
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-stone-400 text-sm mt-0.5">credit_card</span>
+                    Ensure your card details and CVC are correct
+                </li>
+            </ul>
+        </div>
+        
+        <div class="space-y-4">
+            <a href="#page-payment-success" class="block w-full bg-accent-deep-brown text-white py-4 rounded-xl font-label-caps hover:bg-stone-800 transition-colors shadow-md active:scale-95">RETRY PAYMENT</a>
+            <a href="#page-checkout" class="block w-full bg-white text-stone-600 border border-stone-200 py-4 rounded-xl font-label-caps hover:bg-stone-50 transition-colors">USE ANOTHER METHOD</a>
+        </div>
+    </div>
+</main>
+
+<main id="page-payment-success" style="display:none;" class="pt-32 pb-20 px-8 flex flex-col items-center justify-center min-h-[70vh]">
+    <div class="bg-white p-12 rounded-2xl shadow-sm border border-green-100 max-w-lg w-full text-center relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-2 bg-green-500"></div>
+        <div class="w-24 h-24 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6 shadow-[0_0_40px_rgba(34,197,94,0.2)]">
+            <span class="material-symbols-outlined text-5xl text-green-500">check_circle</span>
+        </div>
+        <h2 class="font-h2 text-h2 text-stone-900 mb-2">Payment Successful!</h2>
+        <p class="font-body-lg text-stone-600 mb-8">Thank you for your order. We have received your payment of ₹17,200.</p>
+        
+        <div class="border-t border-b border-stone-100 py-6 mb-8 text-left">
+            <div class="flex justify-between mb-2">
+                <span class="text-stone-500 font-body-sm">Order Number</span>
+                <span class="font-medium">#CHK-98244A</span>
+            </div>
+            <div class="flex justify-between mb-2">
+                <span class="text-stone-500 font-body-sm">Date</span>
+                <span class="font-medium">Today</span>
+            </div>
+            <div class="flex justify-between">
+                <span class="text-stone-500 font-body-sm">Estimated Delivery</span>
+                <span class="font-medium text-accent-deep-brown">4-6 Business Days</span>
+            </div>
+        </div>
+        
+        <a href="#page-collections" class="block w-full bg-accent-deep-brown text-white py-4 rounded-xl font-label-caps hover:bg-stone-800 transition-colors shadow-md active:scale-95">CONTINUE SHOPPING</a>
+    </div>
+</main>
+
+
+
+<!-- ==== profile.html ==== -->
+<main id="page-profile" style="display:none;" class="max-w-[1280px] mx-auto px-8 pt-32 pb-section-desktop">
+<!-- Profile Header -->
+<section class="mb-16">
+<h1 class="font-h1 text-h1 text-text-charcoal mb-unit-sm">Welcome back, Aditi</h1>
+<p class="font-body-lg text-body-lg text-text-soft-brown max-w-2xl">Manage your artisanal collection, track handcrafted orders, and update your personal heritage profile.</p>
+</section>
+<!-- Profile Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-grid-gap">
+<!-- Left Column: Primary Info & Address -->
+<div class="lg:col-span-4 space-y-grid-gap">
+<!-- User Card -->
+<div class="bg-surface-white rounded-xl p-unit-lg shadow-[0_4px_12px_rgba(43,43,43,0.05)] border border-outline-variant/30">
+<div class="flex items-center gap-unit-md mb-unit-lg">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center text-accent-deep-brown font-serif text-h3">
+                            A
+                        </div>
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">Aditi Sharma</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">Member since Oct 2023</p>
+</div>
+</div>
+<div class="space-y-unit-sm border-t border-surface-container pt-unit-md">
+<div class="flex justify-between text-body-sm">
+<span class="text-text-soft-brown">Email</span>
+<span class="text-on-surface">aditi.s@heritage.com</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-text-soft-brown">Phone</span>
+<span class="text-on-surface">+91 98765 43210</span>
+</div>
+</div>
+</div>
+<!-- Primary Address -->
+<div class="bg-surface-white rounded-xl p-unit-lg shadow-[0_4px_12px_rgba(43,43,43,0.05)] border border-outline-variant/30">
+<div class="flex justify-between items-center mb-unit-md">
+<h3 class="font-h3 text-h3">Primary Address</h3>
+<span class="material-symbols-outlined text-text-soft-brown cursor-pointer hover:text-accent-deep-brown transition-colors" data-icon="edit">edit</span>
+</div>
+<div class="font-body-sm text-on-surface leading-relaxed">
+<p class="font-semibold mb-1">Home (Default)</p>
+<p>12/A, Shanti Niketan Apartments</p>
+<p>Jubilee Hills, Road No. 36</p>
+<p>Hyderabad, Telangana 500033</p>
+<p class="mt-2 text-text-soft-brown">India</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Order History & Saved Items -->
+<div class="lg:col-span-8 space-y-grid-gap">
+<!-- Order History -->
+<div class="bg-surface-white rounded-xl p-unit-lg shadow-[0_4px_12px_rgba(43,43,43,0.05)] border border-outline-variant/30">
+<div class="flex justify-between items-center mb-unit-lg">
+<h3 class="font-h3 text-h3">Recent Orders</h3>
+<button class="font-label-caps text-label-caps text-accent-deep-brown hover:underline underline-offset-4">View All</button>
+</div>
+<div class="space-y-unit-md">
+<!-- Order Item 1 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-unit-md bg-surface-container-lowest rounded-lg border border-surface-container hover:border-outline-variant/50 transition-all group">
+<div class="flex items-center gap-unit-md mb-unit-sm md:mb-0">
+<div class="w-12 h-12 bg-surface-container rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-text-soft-brown" data-icon="package_2">package_2</span>
+</div>
+<div>
+<p class="font-body-lg font-medium text-on-surface">#CK-88291</p>
+<p class="font-body-sm text-text-soft-brown">2 items • Mar 12, 2024</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:gap-unit-lg">
+<span class="px-3 py-1 bg-green-50 text-green-700 text-xs font-semibold rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+                                    Delivered
+                                </span>
+<p class="font-body-lg font-semibold text-on-surface">₹14,500</p>
+<span class="material-symbols-outlined text-text-soft-brown group-hover:translate-x-1 transition-transform cursor-pointer" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<!-- Order Item 2 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-unit-md bg-surface-container-lowest rounded-lg border border-surface-container hover:border-outline-variant/50 transition-all group">
+<div class="flex items-center gap-unit-md mb-unit-sm md:mb-0">
+<div class="w-12 h-12 bg-surface-container rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-text-soft-brown" data-icon="local_shipping">local_shipping</span>
+</div>
+<div>
+<p class="font-body-lg font-medium text-on-surface">#CK-88305</p>
+<p class="font-body-sm text-text-soft-brown">1 item • Mar 15, 2024</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:gap-unit-lg">
+<span class="px-3 py-1 bg-secondary-container/20 text-on-secondary-container text-xs font-semibold rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span>
+                                    In Transit
+                                </span>
+<p class="font-body-lg font-semibold text-on-surface">₹8,200</p>
+<span class="material-symbols-outlined text-text-soft-brown group-hover:translate-x-1 transition-transform cursor-pointer" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Saved for Later -->
+<div class="bg-surface-white rounded-xl p-unit-lg shadow-[0_4px_12px_rgba(43,43,43,0.05)] border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-unit-lg">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<h3 class="font-h3 text-h3">Saved for Later</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-unit-lg">
+<!-- Saved Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface-container mb-unit-sm">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A macro photograph of high-quality handcrafted chatai weaving, showing detailed organic textures of natural grass fibers in warm beige and soft brown tones. The lighting is soft and directional, highlighting the intricate geometric patterns and tactile quality of the sustainable material. The overall aesthetic is artisanal and premium, focusing entirely on the craftsmanship of the woven surface without any logos or distracting elements." src="https://lh3.googleusercontent.com/aida/ADBb0ujtM8LXTxHCBzElDTSbrZLTaAKfGtYdbUfgNblU6-kEuRBW6VPHzC9SFMkCD5o7gghN5beQsE4NMm_AD2tQv5XzQbxQ-Du_ZmDX0lMECeplonzbLQr0ApscbA6bHHY3Wz76fuFJPGiDOE899xVlLzKMVVb2OwF9HKAwEJ0XwlbK2B6ZwlxmqpnNhGqEMnfkCpJ-T8j7qpjEVOkM-cqlEZJRsFG_VnGycqeUQpGWyO0uObDVnfy-lsri_X5o5pfGO8ZHpEUpC0eX"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-error text-sm" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg font-medium text-on-surface">Hand-Woven Dhurrie Rug</h4>
+<p class="font-body-sm text-text-soft-brown">Natural Jute &amp; Indigo</p>
+</div>
+<p class="font-body-lg font-semibold text-accent-deep-brown">₹22,000</p>
+</div>
+</div>
+<!-- Saved Product Card 2 (Updated to replace logo placeholder) -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface-container mb-unit-sm">
+<img alt="Artisanal Hand-Woven Dhurrie Rug details" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqDwY266YbKzp6GbAWe5oitA6WC3Hh1RMRLc9ndhsZNlkQ95SBtievy-qglB58wlatMaZoqMW_XzHVXn_S3CgrhIKP3jFcfykTZ6k_XKCmlrjYtotaW-wi_5j0RxCt9oVAGWile02zMoy_AowOlvEV9zfoUWJ37H9iRdoLoY9lte4ZlJfmxx3yYEyWtZmLfu-HLTlBqGd4t9gyvMbu6AyAQ88QE8N4YknYethSohxb0ofrul1p_Dc-aDtFPJZFOgYuR9HFHCZFoho"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-error text-sm" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg font-medium text-on-surface">Artisanal Storage Basket</h4>
+<p class="font-body-sm text-text-soft-brown">Large • Hand-Dyed Sisal</p>
+</div>
+<p class="font-body-lg font-semibold text-accent-deep-brown">₹4,800</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+<!-- ==== search.html ==== -->
+<main id="page-search" style="display:none;" class="min-h-screen pt-32 pb-20 px-8 max-w-[1280px] mx-auto">
+<!-- Search Input Section -->
+<section class="mb-section-desktop">
+<div class="relative group">
+<input autofocus="" class="w-full bg-transparent border-0 border-b border-outline-variant py-6 text-h2 font-h2 text-text-charcoal placeholder:text-stone-400 focus:ring-0 focus:border-accent-deep-brown transition-colors" placeholder="Search for artisans, textures, or products..." type="text"/>
+<div class="absolute right-0 bottom-6 text-stone-400">
+<span class="material-symbols-outlined text-3xl">arrow_forward</span>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-grid-gap">
+<!-- Trending Searches Sidebar -->
+<aside class="lg:col-span-3 space-y-unit-lg">
+<h3 class="font-label-caps text-label-caps text-text-soft-brown uppercase">Trending Searches</h3>
+<ul class="space-y-4">
+<li class="group flex items-center gap-2 cursor-pointer transition-all active:scale-95">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-accent-deep-brown transition-colors">trending_up</span>
+<span class="font-body-lg text-text-charcoal group-hover:text-accent-deep-brown transition-colors">Rattan Wall Art</span>
+</li>
+<li class="group flex items-center gap-2 cursor-pointer transition-all active:scale-95">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-accent-deep-brown transition-colors">trending_up</span>
+<span class="font-body-lg text-text-charcoal group-hover:text-accent-deep-brown transition-colors">Natural Fiber Rugs</span>
+</li>
+<li class="group flex items-center gap-2 cursor-pointer transition-all active:scale-95">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-accent-deep-brown transition-colors">trending_up</span>
+<span class="font-body-lg text-text-charcoal group-hover:text-accent-deep-brown transition-colors">Artisanal Storage Baskets</span>
+</li>
+<li class="group flex items-center gap-2 cursor-pointer transition-all active:scale-95">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-accent-deep-brown transition-colors">trending_up</span>
+<span class="font-body-lg text-text-charcoal group-hover:text-accent-deep-brown transition-colors">Linen Weave Cushions</span>
+</li>
+</ul>
+</aside>
+<!-- Curated Suggestions Gallery -->
+<section class="lg:col-span-9">
+<div class="flex justify-between items-end mb-unit-lg">
+<h3 class="font-label-caps text-label-caps text-text-soft-brown uppercase">Curated Suggestions</h3>
+<a class="font-label-caps text-label-caps text-accent-deep-brown underline underline-offset-4 hover:opacity-75" href="#">View All Collections</a>
+</div>
+<!-- Bento Grid / Gallery -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-grid-gap">
+<!-- Suggestion Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-white shadow-sm transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-md aspect-[1.25]">
+<img alt="Symmetry Floor Mat" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG1td2stfEdC99ggeXoDUhn_Ax6Ui8w3znIozRkyW4T4AeScBAkQy6nDIBEZ0k2zoMxijImyNf4zQfgnmypyjckYhx6xPLE3gSXA1zVSZR7VxSI_b5ZNjkqPRo3OgtfP03CmmW_ALqAFX4QXENA174MboT_efWmIRb58uLZ4sM0AR8Kw-CFgOIh1BJei80rVrzdxXggrGiCCXioXzJRc_cz5X-x7w1iN9AWj_oNlmBB4KZEHwjAwTwBOaaMfD4TcqSi_xqHPybluY"/>
+</div>
+<div class="mt-4">
+<p class="font-label-caps text-label-caps text-text-soft-brown">Heritage Collection</p>
+<h4 class="font-h3 text-h3 text-text-charcoal mt-1">Symmetry Floor Mat</h4>
+<p class="font-body-sm text-text-charcoal mt-1">₹10,200</p>
+</div>
+</div>
+<!-- Suggestion Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-white shadow-sm transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-md aspect-[1.25]">
+<img alt="Earthy Wall Panel" class="w-full h-full object-cover" src="decor-panel.jpeg"/>
+</div>
+<div class="mt-4">
+<p class="font-label-caps text-label-caps text-text-soft-brown">Limited Edition</p>
+<h4 class="font-h3 text-h3 text-text-charcoal mt-1">Earthy Wall Panel</h4>
+<p class="font-body-sm text-text-charcoal mt-1">₹17,500</p>
+</div>
+</div>
+<!-- Suggestion Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-white shadow-sm transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-md aspect-[1.25]">
+<img alt="Structural Basket" class="w-full h-full object-cover" src="red-cover.jpeg"/>
+</div>
+<div class="mt-4">
+<p class="font-label-caps text-label-caps text-text-soft-brown">Modern Home</p>
+<h4 class="font-h3 text-h3 text-text-charcoal mt-1">Structural Basket</h4>
+<p class="font-body-sm text-text-charcoal mt-1">₹7,200</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+<!-- ==== support.html ==== -->
+<main id="page-support" style="display:none;" class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-[1280px] mx-auto px-8 mb-20 text-center">
+<h1 class="font-h1 text-h1 text-text-charcoal mb-4">How can we help you?</h1>
+<p class="font-body-lg text-body-lg text-text-soft-brown max-w-2xl mx-auto">
+                Discover how to cherish your handcrafted pieces or find information regarding your orders and inquiries.
+            </p>
+</section>
+<!-- Product Care Guide Section -->
+<section class="max-w-[1280px] mx-auto px-8 mb-20">
+<div class="bg-surface-white rounded-xl shadow-sm overflow-hidden grid md:grid-cols-2 gap-0 border border-stone-100">
+<div class="p-12 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-secondary mb-4">CRAFTSMANSHIP CARE</span>
+<h2 class="font-h2 text-h2 text-text-charcoal mb-6">Product Care Guide</h2>
+<p class="font-body-lg text-body-lg text-text-soft-brown mb-8">
+                        Our woven fibers are natural and living materials. To ensure the longevity of your Chataikaara heritage piece, follow our artisanal preservation methods.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="cleaning_services">cleaning_services</span>
+<div>
+<h3 class="font-h3 text-h3 text-text-charcoal text-[18px] mb-1">Dusting &amp; Cleaning</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">Use a soft, dry brush or vacuum with a brush attachment once a month to remove surface dust.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="water_drop">water_drop</span>
+<div>
+<h3 class="font-h3 text-h3 text-text-charcoal text-[18px] mb-1">Moisture Management</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">Keep pieces in well-ventilated areas. If a spill occurs, blot immediately with a damp (not wet) white cloth.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-accent-deep-brown" data-icon="wb_sunny">wb_sunny</span>
+<div>
+<h3 class="font-h3 text-h3 text-text-charcoal text-[18px] mb-1">Sun Protection</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">Prolonged exposure to direct sunlight may cause natural fading. Rotate pieces seasonally to ensure even aging.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative h-full min-h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A detailed lifestyle shot of a handcrafted woven basket in a sunlit modern living room, resting on a wooden floor near a minimalist sofa. The lighting is soft and natural, emphasizing the texture of the organic fibers and the artisanal quality of the weave. The scene conveys a sense of sustainable luxury and modern heritage." src="decor-panel.jpeg"/>
+</div>
+</div>
+</section>
+<!-- Shipping & Returns Bento Section -->
+<section class="max-w-[1280px] mx-auto px-8 mb-20">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="md:col-span-1 bg-surface-white p-10 rounded-xl shadow-sm border border-stone-100 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-accent-deep-brown text-4xl mb-4" data-icon="local_shipping">local_shipping</span>
+<h3 class="font-h3 text-h3 mb-4">Domestic Shipping</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">Complimentary shipping across India on orders above ₹5,000. Delivery typically takes 5-7 business days.</p>
+</div>
+<div class="md:col-span-1 bg-surface-white p-10 rounded-xl shadow-sm border border-stone-100 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-accent-deep-brown text-4xl mb-4" data-icon="public">public</span>
+<h3 class="font-h3 text-h3 mb-4">Global Heritage</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">We ship our handcrafted collections worldwide. International transit times vary between 10-14 business days.</p>
+</div>
+<div class="md:col-span-1 bg-surface-white p-10 rounded-xl shadow-sm border border-stone-100 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-accent-deep-brown text-4xl mb-4" data-icon="assignment_return">assignment_return</span>
+<h3 class="font-h3 text-h3 mb-4">Returns Policy</h3>
+<p class="font-body-sm text-body-sm text-text-soft-brown">Due to the artisanal nature of our products, we offer returns for store credit within 7 days of delivery for unused items.</p>
+</div>
+</div>
+</section>
+<!-- Send an Inquiry Contact Form -->
+<section class="max-w-[1280px] mx-auto px-8 mb-20 chatai-pattern py-20 rounded-2xl">
+<div class="max-w-3xl mx-auto bg-surface-white p-12 rounded-xl shadow-sm">
+<div class="text-center mb-10">
+<h2 class="font-h2 text-h2 text-text-charcoal mb-2">Send an Inquiry</h2>
+<p class="font-body-lg text-body-lg text-text-soft-brown">Our heritage consultants are here to assist with bespoke requests or concerns.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-text-soft-brown">Full Name</label>
+<input class="border-stone-200 focus:border-accent-deep-brown focus:ring-accent-deep-brown rounded-lg py-3 px-4 text-body-sm font-body-sm" placeholder="Arjun Sharma" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-text-soft-brown">Email Address</label>
+<input class="border-stone-200 focus:border-accent-deep-brown focus:ring-accent-deep-brown rounded-lg py-3 px-4 text-body-sm font-body-sm" placeholder="arjun@heritage.com" type="email"/>
+</div>
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-text-soft-brown">Subject</label>
+<select class="border-stone-200 focus:border-accent-deep-brown focus:ring-accent-deep-brown rounded-lg py-3 px-4 text-body-sm font-body-sm">
+<option>Product Inquiry</option>
+<option>Bespoke Consultation</option>
+<option>Shipping Status</option>
+<option>Collaborations</option>
+</select>
+</div>
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-text-soft-brown">Your Message</label>
+<textarea class="border-stone-200 focus:border-accent-deep-brown focus:ring-accent-deep-brown rounded-lg py-3 px-4 text-body-sm font-body-sm" placeholder="How can we help you today?" rows="5"></textarea>
+</div>
+<div class="md:col-span-2 mt-4">
+<button class="w-full bg-accent-deep-brown text-white py-4 px-8 rounded-lg font-label-caps text-label-caps transition-all active:scale-95 shadow-sm hover:opacity-90">
+                            Send Inquiry
+                        </button>
+</div>
+</form>
+</div>
+</section>
+</main>
+
+  <script>
+    function navigateToHash() {
+      const hash = window.location.hash || '#page-index-chat';
+      const targetId = hash.substring(1);
+      
+      const pages = document.querySelectorAll('main[id^="page-"]');
+      let found = false;
+      // Handle Loading Interception for Our Story
+      const isOurStory = targetId === 'page-our-story';
+      const isOurStoryRetry = targetId === 'page-our-story-retry';
+      
+      pages.forEach(page => {
+        if (isOurStory || isOurStoryRetry) {
+            // Show loading initially instead of our-story
+            if (page.id === 'page-loading') {
+                page.style.display = 'flex';
+                found = true;
+            } else {
+                page.style.display = 'none';
+            }
+        } else {
+            // Normal flow for other pages
+            if (page.id === targetId) {
+                page.style.display = '';
+                found = true;
+            } else {
+                page.style.display = 'none';
+            }
+        }
+      });
+
+      if (isOurStory) {
+          // Simulate failure on first try
+          setTimeout(() => {
+              document.getElementById('page-loading').style.display = 'none';
+              document.getElementById('page-story-error').style.display = 'flex';
+              window.scrollTo(0, 0);
+          }, 1500);
+      } else if (isOurStoryRetry) {
+          // Succeed on retry
+          setTimeout(() => {
+              document.getElementById('page-loading').style.display = 'none';
+              document.getElementById('page-our-story').style.display = '';
+              
+              // Force navbar active state to look like we are on "Our Story"
+              const navLinks = document.querySelectorAll('.hidden.md\\:flex a[href^="#page-"]');
+              navLinks.forEach(link => {
+                if (link.getAttribute('href') === '#page-our-story') {
+                  link.className = "text-orange-800 dark:text-orange-300 border-b-2 border-orange-800 dark:border-orange-300 pb-1 cursor-pointer transition-all active:scale-95";
+                } else {
+                  link.className = "text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-all active:scale-95";
+                }
+              });
+
+              window.scrollTo(0, 0);
+          }, 1500);
+      }
+      
+      let activeId = targetId;
+      if (!found && pages.length > 0) {
+        pages[0].style.display = '';
+        activeId = pages[0].id;
+      }
+      
+      const navLinks = document.querySelectorAll('.hidden.md\\:flex a[href^="#page-"]');
+      navLinks.forEach(link => {
+        if (link.getAttribute('href') === '#' + activeId) {
+          link.className = "text-orange-800 dark:text-orange-300 border-b-2 border-orange-800 dark:border-orange-300 pb-1 cursor-pointer transition-all active:scale-95";
+        } else {
+          link.className = "text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-all active:scale-95";
+        }
+      });
+      
+      window.scrollTo(0, 0);
+    }
+    
+    window.addEventListener('hashchange', navigateToHash);
+    document.addEventListener('DOMContentLoaded', navigateToHash);
+  </script>
+  
+<!-- Footer -->
+<footer class="w-full py-20 px-8 bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 font-serif text-sm leading-relaxed">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1280px] mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-serif font-semibold text-stone-800 dark:text-stone-200">
+                    Chataikaara
+                </div>
+<p class="text-stone-500 dark:text-stone-400 max-w-xs">
+                    Celebrating the enduring beauty of traditional weaving through modern design and ethical craftsmanship.
+                </p>
+<div class="flex space-x-4">
+<a class="text-stone-500 hover:text-orange-800 transition-colors material-symbols-outlined" href="#">facebook</a>
+<a class="text-stone-500 hover:text-orange-800 transition-colors material-symbols-outlined" href="#">photo_camera</a>
+<a class="text-stone-500 hover:text-orange-800 transition-colors material-symbols-outlined" href="#">brand_family</a>
+</div>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-bold text-stone-900 dark:text-stone-50 mb-2">Shop</h4>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">New Arrivals</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Handbags</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Home Decor</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Floor Mats</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-bold text-stone-900 dark:text-stone-50 mb-2">Information</h4>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Sustainability</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Shipping &amp; Returns</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Journal</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-bold text-stone-900 dark:text-stone-50 mb-2">Legal</h4>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-800 dark:hover:text-orange-300 underline-offset-4 ease-in-out duration-200" href="#">Terms of Service</a>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto mt-20 pt-8 border-t border-stone-200 dark:border-stone-800 text-center text-stone-400">
+            © 2024 Chataikaara. Handcrafted for a Modern Heritage.
+        </div>
+</footer>
+</body></html>
